@@ -1,0 +1,13 @@
+{
+  "name": "noteclaw",
+  "version": "0.1.1",
+  "description": "Connect Claude Code to your NoteClaw knowledge base.",
+  "bin": { "noteclaw": "./bin/noteclaw.js" },
+  "files": ["bin/noteclaw.js", "skill/client.js", "skill/SKILL.md"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "homepage": "https://noteclaw.ai",
+  "repository": { "type": "git", "url": "git+https://github.com/dizhu/noteclaw-cli.git" },
+  "author": "noteclaw.ai",
+  "license": "MIT"
+}
